@@ -1,9 +1,7 @@
 # Getting started ⚡️
 
 * ▶️ [Getting Started (this page)](#license-manager-getting-started)
-* ⏬ [Deploy and Configure the PEP](Deploy-And-Configure-the-License-Manager)
-* ⏬ [Platform Resource Management](Platform-Resource-Management)
-* ⏬ [Access Enforcement](Access-Enforcement)
+* ⏬ [Deploy and Configure the License Manager](Deploy-And-Configure-the-License-Manager)
 
 # License Manager Preparation
 
